@@ -67,19 +67,28 @@ const features = [
 
 const testimonials = [
   {
-    name: 'Sarah L.',
-    title: 'Stratège en Marketing Digital',
+    name: 'SL',
     quote: 'Ce n\'était pas seulement un cours; c\'était une transformation de carrière. Les stratégies sont pratiques, puissantes et livrées avec une passion vraiment contagieuse.',
   },
   {
-    name: 'Michael B.',
-    title: 'Fondateur de E-Shop',
+    name: 'MB',
     quote: 'J\'ai pu lancer ma boutique en quelques semaines et réaliser mes premières ventes plus rapidement que je ne l\'aurais jamais imaginé. Le contenu est de premier ordre.',
   },
   {
-    name: 'Jessica P.',
-    title: 'Créatrice de contenu',
+    name: 'JP',
     quote: 'Les modules sur la création d\'audience et la monétisation étaient de pures pépites d\'or. Mon audience a doublé et j\'ai décroché mes premiers partenariats de marque.',
+  },
+  {
+    name: 'AD',
+    quote: 'Exceptionnel ! J\'ai appris plus en quelques semaines qu\'en des mois de recherches personnelles. Hautement recommandé pour quiconque est sérieux au sujet du commerce en ligne.',
+  },
+  {
+    name: 'CG',
+    quote: 'La clarté et la profondeur du contenu sont inégalées. Chaque leçon est une étape concrète vers le succès. J\'ai enfin la confiance nécessaire pour développer mon projet.',
+  },
+  {
+    name: 'NT',
+    quote: 'Le soutien de la communauté est un véritable plus. Échanger avec d\'autres entrepreneurs qui partagent les mêmes défis est incroyablement motivant.',
   },
 ]
 
@@ -186,7 +195,7 @@ export default function Home() {
               Découvrez comment nous avons transformé des ambitions en réussites.
             </p>
           </div>
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
             {testimonials.map((testimonial, index) => (
               <Card key={index} className="bg-gray-50/50">
                 <CardContent className="p-8 text-center">
@@ -195,7 +204,7 @@ export default function Home() {
                     &ldquo;{testimonial.quote}&rdquo;
                   </blockquote>
                   <p className="mt-6 font-headline text-base font-semibold text-primary">
-                    - {testimonial.name}, {testimonial.title}
+                    - {testimonial.name}
                   </p>
                 </CardContent>
               </Card>
