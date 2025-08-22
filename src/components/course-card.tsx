@@ -29,7 +29,7 @@ export function CourseCard({
       </CardContent>
       <CardFooter className="flex items-center justify-between p-6 pt-0">
         <p className="font-headline text-2xl font-bold text-primary">
-          ${price}
+          {price}
         </p>
         <Button>
           <Tag className="mr-2 h-4 w-4" /> S'inscrire

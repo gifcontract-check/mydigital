@@ -31,19 +31,25 @@ const courses = [
     title: "Maîtrise du Marketing Digital",
     description:
       "Maîtrisez le SEO, les médias sociaux et le marketing de contenu pour dominer l'espace en ligne.",
-    price: "499",
+    price: "97.99€",
   },
   {
     title: "Empire E-commerce",
     description:
       "Créez et développez une boutique en ligne réussie à partir de zéro. Apprenez le sourcing de produits, le branding et les tunnels de vente.",
-    price: "699",
+    price: "59.90€",
   },
   {
     title: "Le Plan du Créateur de Contenu",
     description:
       "Créez du contenu convaincant qui développe une audience et génère des revenus. Pour les blogueurs, YouTubers et influenceurs.",
-    price: "349",
+    price: "0€",
+  },
+  {
+    title: "Introduction au Business en Ligne",
+    description:
+      "Découvrez les bases pour lancer votre activité sur internet. Idéal pour les débutants complets.",
+    price: "0€",
   },
 ];
 
@@ -197,7 +203,7 @@ export default function Home() {
               Des plans étape par étape pour construire votre empire en ligne.
             </p>
           </div>
-          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
             {courses.map((course) => (
               <CourseCard key={course.title} {...course} />
             ))}
