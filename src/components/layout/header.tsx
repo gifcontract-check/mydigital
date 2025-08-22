@@ -8,6 +8,7 @@ import { Menu, Rocket } from "lucide-react";
 
 const navLinks = [
   { href: "#courses", label: "Cours" },
+  { href: "#testimonials", label: "Avis" },
   { href: "#faq", label: "FAQ" },
   { href: "#about", label: "À propos" },
 ];
@@ -37,7 +38,9 @@ export function Header() {
         </nav>
         <div className="flex flex-1 items-center justify-end">
           <div className="hidden md:block">
-            <Button>Commencer</Button>
+            <Button asChild>
+              <Link href="#courses">Commencer</Link>
+            </Button>
           </div>
           <Sheet open={isSheetOpen} onOpenChange={setSheetOpen}>
             <SheetTrigger asChild>
@@ -70,7 +73,9 @@ export function Header() {
                     </Link>
                   ))}
                 </nav>
-                <Button className="mt-8">Commencer</Button>
+                <Button asChild className="mt-8">
+                  <Link href="#courses" onClick={() => setSheetOpen(false)}>Commencer</Link>
+                </Button>
               </div>
             </SheetContent>
           </Sheet>

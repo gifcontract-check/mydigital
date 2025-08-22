@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { CourseCard } from "@/components/course-card";
 import {
@@ -7,6 +8,14 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion"
 import { Card, CardContent } from "@/components/ui/card";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
+
 import {
   Rocket,
   Target,
@@ -90,6 +99,18 @@ const testimonials = [
     name: 'NT',
     quote: 'Le soutien de la communauté est un véritable plus. Échanger avec d\'autres entrepreneurs qui partagent les mêmes défis est incroyablement motivant.',
   },
+  {
+    name: 'EF',
+    quote: 'Le cours sur le marketing digital a complètement changé ma perspective. Les résultats ont été presque immédiats. Une formation indispensable.',
+  },
+  {
+    name: 'LH',
+    quote: 'Simple, direct et incroyablement efficace. J\'ai pu appliquer les concepts dès le premier jour et voir un impact direct sur mon activité.',
+  },
+  {
+    name: 'SO',
+    quote: 'Je suis passé de zéro connaissance en e-commerce à une boutique rentable en moins de trois mois. Je ne peux que recommander.',
+  }
 ]
 
 const faqs = [
@@ -134,11 +155,11 @@ export default function Home() {
             Transformez votre ambition en une entreprise en ligne florissante. Nous fournissons les outils, les stratégies et le mentorat pour votre succès.
           </p>
           <div className="mt-8 flex justify-center gap-4">
-            <Button size="lg" className="font-bold">
-              Explorer les cours
+            <Button size="lg" className="font-bold" asChild>
+              <Link href="#courses">Explorer les cours</Link>
             </Button>
-            <Button size="lg" variant="outline" className="font-bold">
-              À propos du formateur
+            <Button size="lg" variant="outline" className="font-bold" asChild>
+              <Link href="#faq">À propos du formateur</Link>
             </Button>
           </div>
         </div>
@@ -185,7 +206,7 @@ export default function Home() {
       </section>
 
       {/* Testimonial Section */}
-      <section className="py-16 sm:py-24">
+      <section id="testimonials" className="py-16 sm:py-24">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
@@ -195,21 +216,35 @@ export default function Home() {
               Découvrez comment nous avons transformé des ambitions en réussites.
             </p>
           </div>
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {testimonials.map((testimonial, index) => (
-              <Card key={index} className="bg-gray-50/50">
-                <CardContent className="p-8 text-center">
-                  <StarRating />
-                  <blockquote className="mt-4 text-lg font-medium italic">
-                    &ldquo;{testimonial.quote}&rdquo;
-                  </blockquote>
-                  <p className="mt-6 font-headline text-base font-semibold text-primary">
-                    - {testimonial.name}
-                  </p>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
+          <Carousel
+            opts={{
+              align: "start",
+              loop: true,
+            }}
+            className="w-full max-w-6xl mx-auto"
+          >
+            <CarouselContent>
+              {testimonials.map((testimonial, index) => (
+                <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                  <div className="p-1 h-full">
+                    <Card className="bg-gray-50/50 flex flex-col h-full">
+                      <CardContent className="p-8 text-center flex-1 flex flex-col justify-center">
+                        <StarRating />
+                        <blockquote className="mt-4 text-lg font-medium italic">
+                          &ldquo;{testimonial.quote}&rdquo;
+                        </blockquote>
+                        <p className="mt-6 font-headline text-base font-semibold text-primary">
+                          - {testimonial.name}
+                        </p>
+                      </CardContent>
+                    </Card>
+                  </div>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            <CarouselPrevious />
+            <CarouselNext />
+          </Carousel>
         </div>
       </section>
       
