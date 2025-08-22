@@ -46,7 +46,7 @@ export function CourseCard({
           ${price}
         </p>
         <Button>
-          <Tag className="mr-2 h-4 w-4" /> Enroll Now
+          <Tag className="mr-2 h-4 w-4" /> S'inscrire
         </Button>
       </CardFooter>
     </Card>

@@ -29,10 +29,10 @@ import { useToast } from "@/hooks/use-toast";
 const formSchema = z.object({
   interests: z
     .string()
-    .min(10, "Please describe your interests in a bit more detail."),
+    .min(10, "Veuillez décrire vos intérêts plus en détail."),
   goals: z
     .string()
-    .min(10, "Please describe your goals in a bit more detail."),
+    .min(10, "Veuillez décrire vos objectifs plus en détail."),
 });
 
 export function AIAdvisor() {
@@ -56,7 +56,7 @@ export function AIAdvisor() {
       if (response.error) {
         toast({
           variant: "destructive",
-          title: "An error occurred",
+          title: "Une erreur est survenue",
           description: response.error,
         });
       } else {
@@ -65,8 +65,8 @@ export function AIAdvisor() {
     } catch (error) {
       toast({
         variant: "destructive",
-        title: "An error occurred",
-        description: "Could not get recommendation. Please try again.",
+        title: "Une erreur est survenue",
+        description: "Impossible d'obtenir la recommandation. Veuillez réessayer.",
       });
     } finally {
       setLoading(false);
@@ -78,10 +78,10 @@ export function AIAdvisor() {
       <CardHeader className="bg-primary/5 text-center p-8">
         <BrainCircuit className="mx-auto h-12 w-12 text-primary" />
         <CardTitle className="font-headline text-3xl mt-4">
-          AI-Powered Course Advisor
+          Conseiller de cours IA
         </CardTitle>
         <CardDescription className="text-lg mt-2">
-          Let our AI find the perfect course to match your ambition.
+          Laissez notre IA trouver le cours parfait pour correspondre à votre ambition.
         </CardDescription>
       </CardHeader>
       <CardContent className="p-8">
@@ -94,11 +94,11 @@ export function AIAdvisor() {
                 render={({ field }) => (
                   <FormItem>
                     <FormLabel className="text-lg font-headline">
-                      Your Interests
+                      Vos intérêts
                     </FormLabel>
                     <FormControl>
                       <Textarea
-                        placeholder="e.g., social media marketing, building communities, graphic design, SEO..."
+                        placeholder="ex: marketing des médias sociaux, création de communautés, design graphique, SEO..."
                         className="resize-none h-32"
                         {...field}
                       />
@@ -113,11 +113,11 @@ export function AIAdvisor() {
                 render={({ field }) => (
                   <FormItem>
                     <FormLabel className="text-lg font-headline">
-                      Your Goals
+                      Vos objectifs
                     </FormLabel>
                     <FormControl>
                       <Textarea
-                        placeholder="e.g., launch an online store, become a freelance marketer, grow my YouTube channel..."
+                        placeholder="ex: lancer une boutique en ligne, devenir un spécialiste du marketing indépendant, développer ma chaîne YouTube..."
                         className="resize-none h-32"
                         {...field}
                       />
@@ -132,12 +132,12 @@ export function AIAdvisor() {
                 {loading ? (
                   <>
                     <Loader2 className="mr-2 h-5 w-5 animate-spin" />
-                    Generating...
+                    Génération...
                   </>
                 ) : (
                   <>
                     <Sparkles className="mr-2 h-5 w-5" />
-                    Get My Recommendation
+                    Obtenir ma recommandation
                   </>
                 )}
               </Button>
@@ -149,7 +149,7 @@ export function AIAdvisor() {
             <CardHeader>
               <CardTitle className="font-headline text-xl flex items-center">
                 <Sparkles className="h-5 w-5 mr-2 text-primary" />
-                Your Personalized Recommendation
+                Votre recommandation personnalisée
               </CardTitle>
             </CardHeader>
             <CardContent>

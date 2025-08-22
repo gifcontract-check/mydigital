@@ -7,9 +7,9 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Menu, Rocket } from "lucide-react";
 
 const navLinks = [
-  { href: "#courses", label: "Courses" },
-  { href: "#ai-advisor", label: "AI Advisor" },
-  { href: "#about", label: "About" },
+  { href: "#courses", label: "Cours" },
+  { href: "#ai-advisor", label: "Conseiller IA" },
+  { href: "#about", label: "À propos" },
 ];
 
 export function Header() {
@@ -21,7 +21,7 @@ export function Header() {
         <Link href="/" className="mr-6 flex items-center space-x-2">
           <Rocket className="h-6 w-6 text-primary" />
           <span className="font-headline text-lg font-bold">
-            My Digital Edge
+            My Digital
           </span>
         </Link>
         <nav className="hidden items-center gap-6 text-sm md:flex">
@@ -37,7 +37,7 @@ export function Header() {
         </nav>
         <div className="flex flex-1 items-center justify-end">
           <div className="hidden md:block">
-            <Button>Get Started</Button>
+            <Button>Commencer</Button>
           </div>
           <Sheet open={isSheetOpen} onOpenChange={setSheetOpen}>
             <SheetTrigger asChild>
@@ -55,7 +55,7 @@ export function Header() {
                 >
                   <Rocket className="h-6 w-6 text-primary" />
                   <span className="font-headline text-lg font-bold">
-                    My Digital Edge
+                    My Digital
                   </span>
                 </Link>
                 <nav className="flex flex-col gap-4">
@@ -70,7 +70,7 @@ export function Header() {
                     </Link>
                   ))}
                 </nav>
-                <Button className="mt-8">Get Started</Button>
+                <Button className="mt-8">Commencer</Button>
               </div>
             </SheetContent>
           </Sheet>

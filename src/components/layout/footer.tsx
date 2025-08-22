@@ -12,11 +12,11 @@ export function Footer() {
             <Link href="/" className="flex items-center space-x-2">
               <Rocket className="h-8 w-8 text-primary" />
               <span className="font-headline text-xl font-bold">
-                My Digital Edge
+                My Digital
               </span>
             </Link>
             <p className="mt-4 text-muted-foreground">
-              Your partner in digital success.
+              Votre partenaire pour le succès numérique.
             </p>
             <div className="mt-4 flex space-x-4">
               <Link href="#" aria-label="Twitter">
@@ -33,14 +33,14 @@ export function Footer() {
           <div className="md:col-span-3">
             <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
               <div>
-                <h3 className="font-headline font-semibold">Company</h3>
+                <h3 className="font-headline font-semibold">Entreprise</h3>
                 <ul className="mt-4 space-y-2">
                   <li>
                     <Link
                       href="#"
                       className="text-muted-foreground hover:text-primary"
                     >
-                      About
+                      À propos
                     </Link>
                   </li>
                   <li>
@@ -56,20 +56,20 @@ export function Footer() {
                       href="#"
                       className="text-muted-foreground hover:text-primary"
                     >
-                      Careers
+                      Carrières
                     </Link>
                   </li>
                 </ul>
               </div>
               <div>
-                <h3 className="font-headline font-semibold">Resources</h3>
+                <h3 className="font-headline font-semibold">Ressources</h3>
                 <ul className="mt-4 space-y-2">
                   <li>
                     <Link
                       href="#courses"
                       className="text-muted-foreground hover:text-primary"
                     >
-                      Courses
+                      Cours
                     </Link>
                   </li>
                   <li>
@@ -85,17 +85,17 @@ export function Footer() {
                       href="#"
                       className="text-muted-foreground hover:text-primary"
                     >
-                      Free Tools
+                      Outils gratuits
                     </Link>
                   </li>
                 </ul>
               </div>
               <div className="col-span-2 sm:col-span-1">
                 <h3 className="font-headline font-semibold">
-                  Join our Newsletter
+                  Rejoignez notre newsletter
                 </h3>
                 <p className="mt-4 text-muted-foreground">
-                  Get exclusive tips and offers directly in your inbox.
+                  Recevez des conseils et des offres exclusives directement dans votre boîte de réception.
                 </p>
                 <form className="mt-4 flex w-full max-w-sm items-center space-x-2">
                   <Input
@@ -103,7 +103,7 @@ export function Footer() {
                     placeholder="Email"
                     aria-label="Email for newsletter"
                   />
-                  <Button type="submit">Subscribe</Button>
+                  <Button type="submit">S'abonner</Button>
                 </form>
               </div>
             </div>
@@ -111,8 +111,7 @@ export function Footer() {
         </div>
         <div className="mt-8 border-t pt-8 text-center text-muted-foreground">
           <p>
-            &copy; {new Date().getFullYear()} My Digital Edge. All Rights
-            Reserved.
+            &copy; {new Date().getFullYear()} My Digital. Tous droits réservés.
           </p>
         </div>
       </div>

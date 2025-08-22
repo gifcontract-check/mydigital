@@ -5,9 +5,9 @@ import { Footer } from "@/components/layout/footer";
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: "My Digital Edge | Online Courses for Digital Success",
+  title: "My Digital | Cours en ligne pour le succès numérique",
   description:
-    "Professional digital products and online training to succeed on the internet (online business, digital marketing).",
+    "Produits numériques professionnels et formations en ligne pour réussir sur internet (business en ligne, marketing digital).",
 };
 
 export default function RootLayout({
@@ -16,7 +16,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="fr" className="dark">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
