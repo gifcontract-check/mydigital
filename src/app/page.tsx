@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { CourseCard } from "@/components/course-card";
@@ -28,15 +29,15 @@ import {
 
 const courses = [
   {
-    title: "Maîtrise du Marketing Digital",
+    title: "Manuel Action Marketing - Formation Complète + Groupe privé",
     description:
-      "Maîtrisez le SEO, les médias sociaux et le marketing de contenu pour dominer l'espace en ligne.",
+      "Formation pratique pour concevoir/déployer des actions marketing efficaces.",
     price: "97.99€",
   },
   {
-    title: "Empire E-commerce",
+    title: "CRÉER ET VENDRE UN PRODUIT DIGITAL + Accompagnement Privé",
     description:
-      "Créez et développez une boutique en ligne réussie à partir de zéro. Apprenez le sourcing de produits, le branding et les tunnels de vente.",
+      "De l'idée à la première vente : la méthode claire et sans détour.",
     price: "59.90€",
   },
   {
@@ -281,3 +282,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
