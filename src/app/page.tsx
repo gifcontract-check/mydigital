@@ -46,11 +46,13 @@ const courses = [
     title: "📘 E-book 2.0 – Comprendre ce qu'est l'AMH : Le business digital clé en main",
     description: "Le guide complet pour comprendre la formation AMH",
     price: "0€",
+    link: "https://shop.beacons.ai/my.digital/2c7e9130-040b-4e24-9863-a97ae17c2466?pageViewSource=lib_view&referrer=https%3A%2F%2Fbeacons.ai%2Fmy.digital%2Fproduit&show_back_button=true",
   },
   {
     title: "📘 Lexique du Marketing Digital",
     description: "50 définitions claires, simples et utiles pour enfin comprendre les bases du marketing digital.",
     price: "0€",
+    link: "https://shop.beacons.ai/my.digital/dec78112-a424-4c54-8a5c-dfd22d77abfb?pageViewSource=lib_view&referrer=https%3A%2F%2Fbeacons.ai%2Fmy.digital%2Fproduit&show_back_button=true",
   },
 ];
 
