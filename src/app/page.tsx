@@ -41,15 +41,13 @@ const courses = [
     price: "59.90€",
   },
   {
-    title: "Le Plan du Créateur de Contenu",
-    description:
-      "Créez du contenu convaincant qui développe une audience et génère des revenus. Pour les blogueurs, YouTubers et influenceurs.",
+    title: "📘 E-book 2.0 – Comprendre ce qu'est l'AMH : Le business digital clé en main",
+    description: "Le guide complet pour comprendre la formation AMH",
     price: "0€",
   },
   {
-    title: "Introduction au Business en Ligne",
-    description:
-      "Découvrez les bases pour lancer votre activité sur internet. Idéal pour les débutants complets.",
+    title: "📘 Lexique du Marketing Digital",
+    description: "50 définitions claires, simples et utiles pour enfin comprendre les bases du marketing digital.",
     price: "0€",
   },
 ];
