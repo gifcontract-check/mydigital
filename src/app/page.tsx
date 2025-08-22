@@ -148,7 +148,7 @@ export default function Home() {
       <section className="relative overflow-hidden py-20 md:py-32">
         <div className="container mx-auto px-4 text-center">
           <div className="absolute inset-0 -z-10 bg-white [mask-image:radial-gradient(ellipse_at_center,white,transparent_70%)]"></div>
-          <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
+          <h1 className="font-headline text-4xl font-semibold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
             Libérez votre <span className="bg-gradient-to-r from-purple-600 to-blue-400 bg-clip-text text-transparent">Potentiel Numérique</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">
