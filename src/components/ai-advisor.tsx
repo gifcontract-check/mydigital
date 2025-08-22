@@ -74,13 +74,13 @@ export function AIAdvisor() {
   }
 
   return (
-    <Card className="w-full max-w-4xl mx-auto overflow-hidden shadow-lg">
-      <CardHeader className="bg-primary/5 text-center p-8">
+    <Card className="w-full max-w-4xl mx-auto overflow-hidden shadow-lg bg-gray-50">
+      <CardHeader className="text-center p-8">
         <BrainCircuit className="mx-auto h-12 w-12 text-primary" />
         <CardTitle className="font-headline text-3xl mt-4">
           Conseiller de cours IA
         </CardTitle>
-        <CardDescription className="text-lg mt-2">
+        <CardDescription className="text-lg mt-2 text-muted-foreground">
           Laissez notre IA trouver le cours parfait pour correspondre à votre ambition.
         </CardDescription>
       </CardHeader>
@@ -99,7 +99,7 @@ export function AIAdvisor() {
                     <FormControl>
                       <Textarea
                         placeholder="ex: marketing des médias sociaux, création de communautés, design graphique, SEO..."
-                        className="resize-none h-32"
+                        className="resize-none h-32 bg-white"
                         {...field}
                       />
                     </FormControl>
@@ -118,7 +118,7 @@ export function AIAdvisor() {
                     <FormControl>
                       <Textarea
                         placeholder="ex: lancer une boutique en ligne, devenir un spécialiste du marketing indépendant, développer ma chaîne YouTube..."
-                        className="resize-none h-32"
+                        className="resize-none h-32 bg-white"
                         {...field}
                       />
                     </FormControl>
@@ -145,7 +145,7 @@ export function AIAdvisor() {
           </form>
         </Form>
         {result && (
-          <Card className="mt-8 bg-background border-primary shadow-sm">
+          <Card className="mt-8 bg-white border-primary/20 shadow-sm">
             <CardHeader>
               <CardTitle className="font-headline text-xl flex items-center">
                 <Sparkles className="h-5 w-5 mr-2 text-primary" />

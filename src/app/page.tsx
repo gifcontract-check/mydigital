@@ -69,11 +69,11 @@ export default function Home() {
   return (
     <div className="bg-background text-foreground">
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gray-900/5 py-20 md:py-32">
+      <section className="relative overflow-hidden py-20 md:py-32">
         <div className="container mx-auto px-4 text-center">
-          <div className="absolute inset-0 -z-10 bg-gradient-to-b from-background via-transparent to-background"></div>
+          <div className="absolute inset-0 -z-10 bg-white [mask-image:radial-gradient(ellipse_at_center,white,transparent_70%)]"></div>
           <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
-            Libérez votre <span className="text-primary">Potentiel Numérique</span>
+            Libérez votre <span className="bg-gradient-to-r from-purple-600 to-blue-400 bg-clip-text text-transparent">Potentiel Numérique</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">
             Transformez votre ambition en une entreprise en ligne florissante. Nous fournissons les outils, les stratégies et le mentorat pour votre succès.
@@ -111,7 +111,7 @@ export default function Home() {
       </section>
 
       {/* Featured Courses Section */}
-      <section id="courses" className="bg-background py-16 sm:py-24">
+      <section id="courses" className="bg-gray-50 py-16 sm:py-24">
         <div className="container mx-auto px-4">
           <div className="text-center">
             <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
@@ -137,9 +137,9 @@ export default function Home() {
       </section>
 
       {/* Testimonial Section */}
-      <section className="py-16 sm:py-24">
+       <section className="py-16 sm:py-24 bg-gray-50">
         <div className="container mx-auto px-4">
-          <Card className="overflow-hidden bg-accent text-accent-foreground">
+          <Card className="overflow-hidden bg-background">
             <CardContent className="p-8 md:p-12">
               <div className="flex flex-col items-center text-center">
                 <Image
@@ -147,13 +147,13 @@ export default function Home() {
                   alt="Auteur du témoignage"
                   width={100}
                   height={100}
-                  className="mb-4 rounded-full border-4 border-accent-foreground/50"
+                  className="mb-4 rounded-full border-4 border-primary/20"
                   data-ai-hint="portrait person"
                 />
                 <blockquote className="max-w-3xl text-xl font-medium italic md:text-2xl">
                   &ldquo;Ce n'était pas seulement un cours; c'était une transformation de carrière. Les stratégies sont pratiques, puissantes et livrées avec une passion vraiment contagieuse.&rdquo;
                 </blockquote>
-                <p className="mt-4 font-headline text-lg font-semibold">
+                <p className="mt-4 font-headline text-lg font-semibold text-primary">
                   - Alex Johnson, Fondateur de Nova Digital
                 </p>
               </div>

@@ -26,7 +26,7 @@ export function CourseCard({
   imageHint,
 }: CourseCardProps) {
   return (
-    <Card className="flex h-full transform flex-col overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-2xl">
+    <Card className="flex h-full transform flex-col overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-xl bg-white">
       <CardHeader className="p-0">
         <Image
           src={imageUrl}
