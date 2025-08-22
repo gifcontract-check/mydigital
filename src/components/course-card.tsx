@@ -1,4 +1,4 @@
-import Image from "next/image";
+
 import {
   Card,
   CardContent,
@@ -9,19 +9,22 @@ import {
 } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Tag } from "lucide-react";
+import Link from "next/link";
 
 interface CourseCardProps {
   title: string;
   description: string;
   price: string;
+  link?: string;
 }
 
 export function CourseCard({
   title,
   description,
   price,
+  link,
 }: CourseCardProps) {
-  return (
+  const cardContent = (
     <Card className="flex h-full transform flex-col overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-xl bg-white">
       <CardContent className="flex-1 p-6">
         <CardTitle className="font-headline text-xl">{title}</CardTitle>
@@ -37,4 +40,14 @@ export function CourseCard({
       </CardFooter>
     </Card>
   );
+
+  if (link) {
+    return (
+      <Link href={link} target="_blank" rel="noopener noreferrer" className="h-full">
+        {cardContent}
+      </Link>
+    );
+  }
+
+  return cardContent;
 }

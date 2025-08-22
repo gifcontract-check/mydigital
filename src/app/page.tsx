@@ -33,12 +33,14 @@ const courses = [
     description:
       "Formation pratique pour concevoir/déployer des actions marketing efficaces.",
     price: "97.99€",
+    link: "https://shop.beacons.ai/my.digital/388469a8-ed20-4f3a-99aa-b394032412ed?pageViewSource=lib_view&referrer=https%3A%2F%2Fbeacons.ai%2Fmy.digital%2Fproduit&show_back_button=true",
   },
   {
     title: "CRÉER ET VENDRE UN PRODUIT DIGITAL + Accompagnement Privé",
     description:
       "De l'idée à la première vente : la méthode claire et sans détour.",
     price: "59.90€",
+    link: "https://shop.beacons.ai/my.digital/34ef6680-771e-4b05-ad48-59ae78e745ca?pageViewSource=lib_view&referrer=https%3A%2F%2Fbeacons.ai%2Fmy.digital%2Fproduit&show_back_button=true",
   },
   {
     title: "📘 E-book 2.0 – Comprendre ce qu'est l'AMH : Le business digital clé en main",
@@ -280,5 +282,3 @@ export default function Home() {
     </div>
   );
 }
-
-    
