@@ -1,6 +1,11 @@
 import { Button } from "@/components/ui/button";
 import { CourseCard } from "@/components/course-card";
-import { AIAdvisor } from "@/components/ai-advisor";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion"
 import { Card, CardContent } from "@/components/ui/card";
 import {
   Rocket,
@@ -8,8 +13,9 @@ import {
   BrainCircuit,
   Award,
   Users,
+  Star,
+  HelpCircle,
 } from "lucide-react";
-import Image from 'next/image';
 
 const courses = [
   {
@@ -17,24 +23,18 @@ const courses = [
     description:
       "Maîtrisez le SEO, les médias sociaux et le marketing de contenu pour dominer l'espace en ligne.",
     price: "499",
-    imageUrl: "https://placehold.co/600x400.png",
-    imageHint: "digital marketing abstract"
   },
   {
     title: "Empire E-commerce",
     description:
       "Créez et développez une boutique en ligne réussie à partir de zéro. Apprenez le sourcing de produits, le branding et les tunnels de vente.",
     price: "699",
-    imageUrl: "https://placehold.co/600x400.png",
-    imageHint: "ecommerce online store"
   },
   {
     title: "Le Plan du Créateur de Contenu",
     description:
       "Créez du contenu convaincant qui développe une audience et génère des revenus. Pour les blogueurs, YouTubers et influenceurs.",
     price: "349",
-    imageUrl: "https://placehold.co/600x400.png",
-    imageHint: "content creation video"
   },
 ];
 
@@ -64,6 +64,52 @@ const features = [
       "Rejoignez un réseau d'entrepreneurs ambitieux et obtenez le soutien dont vous avez besoin pour prospérer.",
   },
 ];
+
+const testimonials = [
+  {
+    name: 'Sarah L.',
+    title: 'Stratège en Marketing Digital',
+    quote: 'Ce n\'était pas seulement un cours; c\'était une transformation de carrière. Les stratégies sont pratiques, puissantes et livrées avec une passion vraiment contagieuse.',
+  },
+  {
+    name: 'Michael B.',
+    title: 'Fondateur de E-Shop',
+    quote: 'J\'ai pu lancer ma boutique en quelques semaines et réaliser mes premières ventes plus rapidement que je ne l\'aurais jamais imaginé. Le contenu est de premier ordre.',
+  },
+  {
+    name: 'Jessica P.',
+    title: 'Créatrice de contenu',
+    quote: 'Les modules sur la création d\'audience et la monétisation étaient de pures pépites d\'or. Mon audience a doublé et j\'ai décroché mes premiers partenariats de marque.',
+  },
+]
+
+const faqs = [
+    {
+      question: "À qui s'adressent ces cours ?",
+      answer: "Nos cours s'adressent à toute personne souhaitant réussir dans le monde numérique : entrepreneurs, spécialistes du marketing, créateurs de contenu, freelances et étudiants. Que vous soyez débutant ou que vous cherchiez à approfondir vos connaissances, vous trouverez un cours adapté à vos besoins."
+    },
+    {
+      question: "Ai-je besoin d'une expérience préalable ?",
+      answer: "Non ! La plupart de nos cours sont conçus pour être accessibles aux débutants, sans aucun prérequis. Nous vous guidons pas à pas, des concepts fondamentaux aux stratégies avancées."
+    },
+    {
+      question: "Quel type de soutien est offert ?",
+      answer: "En vous inscrivant, vous rejoignez notre communauté privée d'entrepreneurs. Vous pourrez y poser des questions, partager vos succès et réseauter avec d'autres étudiants. Vous aurez également accès à des sessions de questions-réponses en direct avec le formateur."
+    },
+    {
+      question: "Y a-t-il une garantie de remboursement ?",
+      answer: "Oui, nous offrons une garantie de remboursement de 30 jours, sans poser de questions. Si vous n'êtes pas entièrement satisfait du cours, contactez-nous simplement dans les 30 jours suivant votre achat pour un remboursement complet."
+    }
+]
+
+const StarRating = ({ rating = 5 }: { rating?: number }) => (
+  <div className="flex items-center gap-1 text-yellow-400">
+    {Array.from({ length: rating }, (_, i) => (
+      <Star key={i} className="h-5 w-5 fill-current" />
+    ))}
+  </div>
+);
+
 
 export default function Home() {
   return (
@@ -129,54 +175,57 @@ export default function Home() {
         </div>
       </section>
 
-      {/* AI Advisor Section */}
-      <section id="ai-advisor" className="py-16 sm:py-24">
-        <div className="container mx-auto px-4">
-          <AIAdvisor />
-        </div>
-      </section>
-
       {/* Testimonial Section */}
-       <section className="py-16 sm:py-24 bg-gray-50">
+      <section className="py-16 sm:py-24">
         <div className="container mx-auto px-4">
-          <Card className="overflow-hidden bg-background">
-            <CardContent className="p-8 md:p-12">
-              <div className="flex flex-col items-center text-center">
-                <Image
-                  src="https://placehold.co/100x100.png"
-                  alt="Auteur du témoignage"
-                  width={100}
-                  height={100}
-                  className="mb-4 rounded-full border-4 border-primary/20"
-                  data-ai-hint="portrait person"
-                />
-                <blockquote className="max-w-3xl text-xl font-medium italic md:text-2xl">
-                  &ldquo;Ce n'était pas seulement un cours; c'était une transformation de carrière. Les stratégies sont pratiques, puissantes et livrées avec une passion vraiment contagieuse.&rdquo;
-                </blockquote>
-                <p className="mt-4 font-headline text-lg font-semibold text-primary">
-                  - Alex Johnson, Fondateur de Nova Digital
-                </p>
-              </div>
-            </CardContent>
-          </Card>
+          <div className="text-center mb-12">
+            <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
+              Ce que nos étudiants disent
+            </h2>
+            <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
+              Découvrez comment nous avons transformé des ambitions en réussites.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
+            {testimonials.map((testimonial, index) => (
+              <Card key={index} className="bg-gray-50/50">
+                <CardContent className="p-8 text-center">
+                  <StarRating />
+                  <blockquote className="mt-4 text-lg font-medium italic">
+                    &ldquo;{testimonial.quote}&rdquo;
+                  </blockquote>
+                  <p className="mt-6 font-headline text-base font-semibold text-primary">
+                    - {testimonial.name}, {testimonial.title}
+                  </p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
         </div>
       </section>
-
-      {/* Final CTA */}
-      <section className="py-16 text-center sm:py-24">
-        <div className="container mx-auto px-4">
-          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
-            Prêt à construire votre avenir ?
-          </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
-            Votre voyage vers le succès numérique commence maintenant. Construisons-le ensemble.
-          </p>
-          <div className="mt-8">
-            <Button size="lg" className="font-bold text-lg px-8 py-6">
-              Commencez votre voyage aujourd'hui
-              <Rocket className="ml-2 h-5 w-5" />
-            </Button>
+      
+      {/* FAQ Section */}
+      <section id="faq" className="bg-gray-50 py-16 sm:py-24">
+        <div className="container mx-auto max-w-4xl px-4">
+          <div className="text-center mb-12">
+            <HelpCircle className="mx-auto h-12 w-12 text-primary" />
+            <h2 className="mt-4 font-headline text-3xl font-bold tracking-tight sm:text-4xl">
+              Questions Fréquemment Posées
+            </h2>
+            <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
+              Vous avez des questions ? Nous avons les réponses.
+            </p>
           </div>
+          <Accordion type="single" collapsible className="w-full">
+            {faqs.map((faq, index) => (
+                <AccordionItem value={`item-${index}`} key={index}>
+                    <AccordionTrigger className="font-headline text-lg font-semibold text-left">{faq.question}</AccordionTrigger>
+                    <AccordionContent className="text-base text-muted-foreground">
+                    {faq.answer}
+                    </AccordionContent>
+                </AccordionItem>
+            ))}
+            </Accordion>
         </div>
       </section>
     </div>

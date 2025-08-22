@@ -14,29 +14,15 @@ interface CourseCardProps {
   title: string;
   description: string;
   price: string;
-  imageUrl: string;
-  imageHint: string;
 }
 
 export function CourseCard({
   title,
   description,
   price,
-  imageUrl,
-  imageHint,
 }: CourseCardProps) {
   return (
     <Card className="flex h-full transform flex-col overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-xl bg-white">
-      <CardHeader className="p-0">
-        <Image
-          src={imageUrl}
-          alt={title}
-          width={600}
-          height={400}
-          className="h-48 w-full object-cover"
-          data-ai-hint={imageHint}
-        />
-      </CardHeader>
       <CardContent className="flex-1 p-6">
         <CardTitle className="font-headline text-xl">{title}</CardTitle>
         <CardDescription className="mt-2">{description}</CardDescription>

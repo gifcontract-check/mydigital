@@ -8,7 +8,7 @@ import { Menu, Rocket } from "lucide-react";
 
 const navLinks = [
   { href: "#courses", label: "Cours" },
-  { href: "#ai-advisor", label: "Conseiller IA" },
+  { href: "#faq", label: "FAQ" },
   { href: "#about", label: "À propos" },
 ];
 
